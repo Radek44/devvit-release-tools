@@ -1,5 +1,9 @@
 # Draft r/Devvit post
 
+Recommended flair: **Discussion**. The post is directly about the Developer
+Platform and asks for useful feedback, while avoiding an app promotion. It also
+stays within r/Devvit's once-per-week limit for sharing work in progress.
+
 ## Title
 
 Two small Devvit Web release guards: safer playtest auth + surface validation
