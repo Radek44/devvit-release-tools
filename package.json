@@ -1,0 +1,31 @@
+{
+  "name": "devvit-release-tools",
+  "version": "0.1.0",
+  "description": "Small release guards for Devvit Web apps",
+  "type": "module",
+  "license": "BSD-3-Clause",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Radek44/devvit-release-tools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Radek44/devvit-release-tools/issues"
+  },
+  "bin": {
+    "devvit-safe-playtest": "bin/devvit-safe-playtest.mjs",
+    "devvit-surface-check": "bin/devvit-surface-check.mjs"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "verify": "npm test && npm pack --dry-run"
+  },
+  "engines": {
+    "node": ">=22.2.0"
+  }
+}
